@@ -1,0 +1,8 @@
+queue_rules:
+  - name: default
+    batch_size: 2
+    batch_max_wait_time: 5 s
+    merge_conditions:
+      - check-success = ci
+merge_queue:
+  max_parallel_checks: 5
